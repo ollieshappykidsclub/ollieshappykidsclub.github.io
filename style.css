@@ -38,7 +38,8 @@ section.tint{background:var(--tint)}
 .c:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .c p{color:var(--soft);margin-top:4px}
 .go{display:block;font-weight:800;margin-top:6px;color:var(--ink)}
-.cover{aspect-ratio:850/1100;border-radius:14px;padding:26px;display:flex;flex-direction:column;justify-content:flex-end;font:800 1.75rem/1.1 Baloo,sans-serif;color:#fff;background:var(--k)}
+.cover{aspect-ratio:850/1100;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;font:800 1.75rem/1.1 Baloo,sans-serif;color:#fff;background:var(--k)}
+.cover img{border-radius:0}.cover span{margin:auto 0;padding:12px 24px}
 .g.books{grid-template-columns:repeat(auto-fill,minmax(min(100%,225px),1fr))}
 .list{padding-left:1.2em;max-width:62ch}.list li{margin:.35rem 0}
 dt{font:700 1.25rem Baloo,sans-serif;margin-top:22px}dd{margin:0;max-width:62ch}
